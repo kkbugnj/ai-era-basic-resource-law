@@ -1,23 +1,16 @@
-# The Basic Resource Law in the AI Era
+# AI时代的基本资源法
 
-> Core Ideological Framework (proposed names: *Ecological Quota Rights* or *The Basic Resource Law for the Post-Scarcity Era*)
+## 一、时代背景与痛点（为什么需要改变？）
 
-To make the idea quickly understandable to the public, scholars, and policymakers, it needs to be distilled into a three-step narrative: **pain point — breakthrough — mechanism**.
+- **传统叙事的失灵**：AI 极大提升了生产力，传统的"资本无限扩张、消费无限增长"遇到物理极限（人的衣食住行有限），纯商业的精细化也面临回报率见顶。
+- **真正的文明瓶颈**：当生产不再是问题，地球的环境承载力（空气、阳光、水、空间）成为人类文明存续的唯一硬约束。
 
-## I. Context and the Pain Point (Why change is needed)
+## 二、核心理念重构（我们要转向哪里？）
 
-- **The failure of the traditional narrative**: AI has dramatically boosted productivity, yet the old story of "infinite capital expansion and infinite consumption growth" has hit physical limits (people's needs for food, clothing, housing, and transport are finite), and even refined commercial optimization is reaching a ceiling on returns.
-- **The true civilizational bottleneck**: Once production is no longer the problem, the Earth's environmental carrying capacity — air, sunlight, water, and space — becomes the single hard constraint on the survival of human civilization.
+- **从"基本收入（UBI）"转向"基本资源权（UBR）"**：在 AI 时代，保障人类尊严的底线不应只是发法币（容易通胀），而应是每个人与生俱来的基础生态资源消耗额度（洁净的空气、适量的水、基础居住空间与光照权）。
+- **AI 的终极使命**：AI 不再只是商业内卷的工具，而是作为全球生态系统的"精密调度员"，实现全人类、全天候、微观颗粒度的资源核算与环境平衡。
 
-## II. Reconstructing the Core Idea (Where we should go)
+## 三、运行与交易机制（如何落地？）
 
-- **From Universal Basic Income (UBI) to Universal Basic Resources (UBR)**: In the AI era, the baseline that safeguards human dignity should not merely be fiat cash (prone to inflation), but every person's innate entitlement to a baseline ecological consumption allowance — clean air, a reasonable share of water, basic living space, and the right to sunlight.
-- **The ultimate mission of AI**: AI is no longer just a tool for cutthroat commercial competition; it becomes the "precision dispatcher" of the global ecosystem, enabling resource accounting and environmental balance for all of humanity, around the clock, at a microscopic granularity.
-
-## III. Operation and Exchange Mechanism (How it works in practice)
-
-- **Quota system and two-way adjustment**: Every person holds an equal baseline ecological quota — an inalienable lifeline for survival plus an adjustable allowance for improvement.
-- **Thrift is wealth; overspending has a price**: Those who consume less than their quota can sell their surplus on the market for economic return (channeling wealth naturally toward low-carbon, frugal lifestyles); those who pursue high-energy, spacious luxury must purchase extra allowances to pay for their environmental cost.
-
-
-
+- **配额制与双向调节**：每个人拥有等量的基础生态配额（不可剥夺的生命红线 + 可调节的改善额度）。
+- **节俭即财富，超支需付费**：消耗低于额度的人，可将省下的额度在市场上出售，获得经济回报（实现财富向低碳、简朴人群的自然转移）；追求高能耗、大空间奢华生活的人，必须购买额外额度为环境成本买单。

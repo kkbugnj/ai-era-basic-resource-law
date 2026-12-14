@@ -1,0 +1,20 @@
+# La Legge delle Risorse Fondamentali nell'Epoca dell'IA
+
+> Quadro ideologico centrale (nomi proposti: *Diritti di Quota Ecologica* o *La Legge delle Risorse Fondamentali per l'Epoca della Post-Scarsità*)
+
+Per rendere l'idea rapidamente comprensibile al pubblico, agli studiosi e ai decisori politici, va distillata in una narrazione in tre passaggi: **punto dolente — svolta — meccanismo**.
+
+## I. Contesto e punto dolente (Perché cambiare è necessario)
+
+- **Il fallimento della narrazione tradizionale**: l'IA ha incrementato enormemente la produttività, eppure la vecchia storia della «crescita infinita del capitale e dei consumi» si è scontrata con limiti fisici (i bisogni delle persone di cibo, abbigliamento, alloggio e trasporto sono finiti), e persino l'ottimizzazione commerciale più raffinata sta raggiungendo un tetto dei rendimenti.
+- **Il vero collo di bottiglia civilizzativo**: quando la produzione non è più un problema, la capacità di carico ambientale della Terra —aria, luce solare, acqua e spazio— diventa l'unico vincolo rigido alla sopravvivenza della civiltà umana.
+
+## II. Ricostruire l'idea centrale (Dove dobbiamo andare)
+
+- **Dal Reddito di Base Universale (UBI) alle Risorse di Base Universali (UBR)**: nell'epoca dell'IA, il minimo che tutela la dignità umana non dovrebbe essere semplice valuta fiat (soggetta a inflazione), ma il diritto innato di ogni persona a una quota di consumo ecologico di base —aria pulita, una parte ragionevole di acqua, spazio abitativo di base e diritto alla luce solare.
+- **La missione ultima dell'IA**: l'IA non è più solo uno strumento di accanita competizione commerciale; diventa il «distributore di precisione» dell'ecosistema globale, consentendo la contabilizzazione delle risorse e l'equilibrio ambientale per tutta l'umanità, 24 ore su 24 e con granularità microscopica.
+
+## III. Meccanismo di funzionamento e scambio (Come funziona in pratica)
+
+- **Sistema di quote e aggiustamento bidirezionale**: ogni persona detiene una quota ecologica di base uguale —una linea di vita inalienabile per la sopravvivenza più un margine regolabile per il miglioramento—.
+- **La frugalità è ricchezza; lo spreco ha un prezzo**: chi consuma meno della propria quota può vendere l'eccedenza sul mercato ottenendo un rendimento economico (incanalando naturalmente la ricchezza verso stili di vita sobri e a basse emissioni); chi persegue il lusso ad alto consumo energetico e ampi spazi deve acquistare quote aggiuntive per pagare il proprio costo ambientale.

@@ -1,0 +1,20 @@
+# Das Grundressorgesetz im KI-Zeitalter
+
+> Zentraler ideologischer Rahmen (vorgeschlagene Namen: *Ökologische Quotenrechte* oder *Das Grundressorgesetz für das Zeitalter des Überflusses*)
+
+Um die Idee für die Öffentlichkeit, Wissenschaftler und politische Entscheidungsträger schnell verständlich zu machen, muss sie auf eine dreistufige Erzählung reduziert werden: **Schmerzpunkt — Durchbruch — Mechanismus**.
+
+## I. Kontext und Schmerzpunkt (Warum ein Wandel nötig ist)
+
+- **Das Scheitern der traditionellen Erzählung**: Die KI hat die Produktivität enorm gesteigert, doch die alte Geschichte vom «unbegrenzten Kapitalwachstum und unbegrenzten Konsumwachstum» ist an physische Grenzen gestoßen (die Bedürfnisse der Menschen nach Nahrung, Kleidung, Wohnraum und Transport sind endlich), und selbst die raffinierteste kommerzielle Optimierung erreicht eine Obergrenze der Rendite.
+- **Das eigentliche zivilisatorische Nadelöhr**: Sobald Produktion kein Problem mehr ist, wird die ökologische Tragfähigkeit der Erde —Luft, Sonnenlicht, Wasser und Raum— zur einzigen harten Einschränkung für das Überleben der menschlichen Zivilisation.
+
+## II. Neubestimmung der Kernidee (Wohin wir gehen sollten)
+
+- **Vom Bedingungslosen Grundeinkommen (UBI) zu Universellen Grundressourcen (UBR)**: Im KI-Zeitalter sollte das Fundament, das die menschliche Würde schützt, nicht bloß Fiatgeld sein (anfällig für Inflation), sondern das angeborene Recht jeder Person auf eine grundlegende ökologische Verbrauchsquote —saubere Luft, einen angemessenen Anteil an Wasser, grundlegenden Wohnraum und das Recht auf Sonnenlicht.
+- **Die ultimative Mission der KI**: KI ist nicht länger nur ein Werkzeug für erbitterten kommerziellen Wettbewerb; sie wird zum «Präzisionsdisponenten» des globalen Ökosystems und ermöglicht Ressourcenabrechnung und ökologisches Gleichgewicht für die gesamte Menschheit, rund um die Uhr und mit mikroskopischer Granularität.
+
+## III. Funktions- und Tauschmechanismus (Wie es in der Praxis funktioniert)
+
+- **Quotensystem und zweiseitige Anpassung**: Jede Person besitzt eine gleich hohe ökologische Grundquote —eine unveräußerliche Lebenslinie zum Überleben plus eine anpassbare Zulage zur Verbesserung—.
+- **Sparsamkeit ist Reichtum; Überschreitung hat einen Preis**: Wer weniger als seine Quote verbraucht, kann den Überschuss auf dem Markt verkaufen und damit wirtschaftlichen Ertrag erzielen (was Reichtum auf natürliche Weise in Richtung kohlenstoffarmer, sparsamer Lebensweisen lenkt); wer energieintensiven, geräumigen Luxus anstrebt, muss zusätzliche Quoten kaufen, um seine ökologischen Kosten zu bezahlen.
