@@ -14,6 +14,8 @@ This README is available in multiple languages:
 - Русский — [README.ru.md](README.ru.md)
 - Italiano — [README.it.md](README.it.md)
 
+For the full manifesto in 11 languages, see [MANIFESTO.i18n.md](MANIFESTO.i18n.md).
+
 ---
 
 ## License

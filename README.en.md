@@ -1,5 +1,7 @@
 # The Basic Resource Law in the AI Era
 
+> Full manifesto: [A Civilizational Proposal for the AI Era](MANIFESTO.i18n.md) (11 languages)
+
 > Core Ideological Framework (proposed names: *Ecological Quota Rights* or *The Basic Resource Law for the Post-Scarcity Era*)
 
 To make the idea quickly understandable to the public, scholars, and policymakers, it needs to be distilled into a three-step narrative: **pain point — breakthrough — mechanism**.
