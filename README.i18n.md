@@ -13,3 +13,9 @@ This README is available in multiple languages:
 - 한국어 — [README.ko.md](README.ko.md)
 - Русский — [README.ru.md](README.ru.md)
 - Italiano — [README.it.md](README.it.md)
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [LICENSE](LICENSE) for details.

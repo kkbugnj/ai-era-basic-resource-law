@@ -18,3 +18,17 @@ Para que a ideia seja rapidamente compreendida pelo público, pelos acadêmicos 
 
 - **Sistema de cotas e ajuste bidirecional**: cada pessoa possui uma cota ecológica básica igualitária —uma linha de vida inalienável para a sobrevivência mais uma cota ajustável para a melhoria—.
 - **A frugalidade é riqueza; o excesso tem um preço**: quem consome menos que sua cota pode vender seu excedente no mercado para obter um retorno econômico (canalizando a riqueza naturalmente para estilos de vida frugais e de baixo carbono); quem busca o luxo energeticamente intensivo e espaçoso deve comprar cotas adicionais para pagar seu custo ambiental.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

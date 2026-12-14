@@ -18,3 +18,17 @@ Para que la idea sea comprendida rápidamente por el público, los académicos y
 
 - **Sistema de cuotas y ajuste bidireccional**: cada persona posee una cuota ecológica básica igualitaria —una línea de vida inalienable para la supervivencia más una asignación ajustable para la mejora—.
 - **La austeridad es riqueza; el exceso tiene un precio**: quienes consumen menos de su cuota pueden vender su excedente en el mercado para obtener un rendimiento económico (canalizando la riqueza naturalmente hacia estilos de vida bajos en carbono y frugales); quienes buscan el lujo de alto consumo energético y amplio espacio deben comprar cuotas adicionales para pagar su costo ambiental.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

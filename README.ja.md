@@ -18,3 +18,17 @@
 
 - **クオータ制と双方向調整**：すべての人が等しい基礎生態クオータを持ちます——不可侵の生存ライフラインと、調整可能な改善枠から成ります。
 - **倹約が富であり、超過には代償が伴う**：クオータを下回る消費者は余剰分を市場で売却して経済的リターンを得られ（富が自然に低炭素・質素なライフスタイルへと流れる）、高エネルギー・広空間の贅沢を追う者は追加クオータを購入して環境コストを支払わねばなりません。
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

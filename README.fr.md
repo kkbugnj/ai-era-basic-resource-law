@@ -18,3 +18,17 @@ Pour rendre l'idée rapidement compréhensible par le public, les chercheurs et 
 
 - **Système de quotas et ajustement bidirectionnel** : chaque personne détient un quota écologique de base égal — une ligne de vie inaliénable pour la survie, plus une allocation ajustable pour l'amélioration.
 - **La frugalité est une richesse ; le dépassement a un coût** : ceux qui consomment moins que leur quota peuvent vendre leur surplus sur le marché pour en tirer un revenu (canalisant naturellement la richesse vers des modes de vie sobres et à faible carbone) ; ceux qui recherchent le luxe énergivore et spacieux doivent acheter des quotas supplémentaires pour payer leur coût environnemental.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

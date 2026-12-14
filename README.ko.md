@@ -18,3 +18,17 @@
 
 - **쿼터제와 쌍방향 조정**: 모든 사람은 동일한 기초 생태 쿼터를 가집니다——생존을 위한 양도 불가능한 생명선과 개선을 위한 조정 가능한 할당량으로 구성됩니다.
 - **검소함이 부이며, 초과에는 대가가 따른다**: 쿼터보다 적게 소비하는 사람은 남은 몫을 시장에서 팔아 경제적 수익을 얻을 수 있고(부가 자연스럽게 저탄소·검소한 생활 방식으로 흘러갑니다), 고에너지·넓은 공간의 사치를 추구하는 사람은 추가 쿼터를 구매해 환경 비용을 지불해야 합니다.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

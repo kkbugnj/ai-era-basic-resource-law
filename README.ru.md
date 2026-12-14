@@ -18,3 +18,17 @@
 
 - **Система квот и двусторонняя регулировка**: каждый человек обладает равной базовой экологической квотой —неотъемлемой жизненной чертой для выживания плюс регулируемой надбавкой для улучшения—.
 - **Бережливость — это богатство; превышение имеет цену**: те, кто потребляет меньше квоты, могут продать излишек на рынке и получить экономическую выгоду (направляя богатство естественным образом к низкоуглеродному, бережливому образу жизни); те, кто стремится к энергоёмкой роскоши с большим пространством, должны покупать дополнительные квоты, чтобы оплатить свои экологические издержки.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

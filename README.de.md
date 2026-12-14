@@ -18,3 +18,17 @@ Um die Idee für die Öffentlichkeit, Wissenschaftler und politische Entscheidun
 
 - **Quotensystem und zweiseitige Anpassung**: Jede Person besitzt eine gleich hohe ökologische Grundquote —eine unveräußerliche Lebenslinie zum Überleben plus eine anpassbare Zulage zur Verbesserung—.
 - **Sparsamkeit ist Reichtum; Überschreitung hat einen Preis**: Wer weniger als seine Quote verbraucht, kann den Überschuss auf dem Markt verkaufen und damit wirtschaftlichen Ertrag erzielen (was Reichtum auf natürliche Weise in Richtung kohlenstoffarmer, sparsamer Lebensweisen lenkt); wer energieintensiven, geräumigen Luxus anstrebt, muss zusätzliche Quoten kaufen, um seine ökologischen Kosten zu bezahlen.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

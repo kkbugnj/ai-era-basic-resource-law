@@ -18,3 +18,17 @@ To make the idea quickly understandable to the public, scholars, and policymaker
 
 - **Quota system and two-way adjustment**: Every person holds an equal baseline ecological quota — an inalienable lifeline for survival plus an adjustable allowance for improvement.
 - **Thrift is wealth; overspending has a price**: Those who consume less than their quota can sell their surplus on the market for economic return (channeling wealth naturally toward low-carbon, frugal lifestyles); those who pursue high-energy, spacious luxury must purchase extra allowances to pay for their environmental cost.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.

@@ -18,3 +18,17 @@ Per rendere l'idea rapidamente comprensibile al pubblico, agli studiosi e ai dec
 
 - **Sistema di quote e aggiustamento bidirezionale**: ogni persona detiene una quota ecologica di base uguale —una linea di vita inalienabile per la sopravvivenza più un margine regolabile per il miglioramento—.
 - **La frugalità è ricchezza; lo spreco ha un prezzo**: chi consuma meno della propria quota può vendere l'eccedenza sul mercato ottenendo un rendimento economico (incanalando naturalmente la ricchezza verso stili di vita sobri e a basse emissioni); chi persegue il lusso ad alto consumo energetico e ampi spazi deve acquistare quote aggiuntive per pagare il proprio costo ambientale.
+
+---
+
+## License
+
+This project ("The Basic Resource Law in the AI Era" and all its translations) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to copy, redistribute, and adapt this material, including for commercial purposes, provided that you:
+
+- **Attribute** — credit the original author (kkbugnj), link to the source, and indicate any changes made;
+- **ShareAlike** — distribute any derivative work under the same CC BY-SA 4.0 license;
+- **No additional restrictions** — do not impose legal or technical measures that restrict others beyond this license.
+
+Translations, critiques, extensions, and derivative works are especially welcome — as long as attribution is preserved and derivatives remain open under the same terms.
