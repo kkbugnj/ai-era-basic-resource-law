@@ -2,7 +2,7 @@
 
 This README is available in multiple languages:
 
-- English — [README.md](README.md)
+- English — [README.en.md](README.en.md)
 - 简体中文 — [README.zh-CN.md](README.zh-CN.md)
 - 繁體中文 — [README.zh-TW.md](README.zh-TW.md)
 - Français — [README.fr.md](README.fr.md)
