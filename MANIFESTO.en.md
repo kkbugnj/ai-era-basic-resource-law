@@ -107,6 +107,21 @@ When AI ceases to be merely a tool of extraction and becomes the instrument pane
 
 ---
 
+### 4. The deeper warning: refusing an "elite zoo" society
+
+Some will ask: if AI can make material abundance almost free, why not let a small elite who control computation and capital run production, and simply "take care of" everyone else with generous benefits and entertainment?
+
+Our answer is no — and this is precisely the trap we must beware of.
+
+Labor may no longer be a necessity for survival, but **participation in social production** remains a necessity for human beings as a species and as citizens. If the vast majority are excluded from the production system, kept alive on welfare and pacified with entertainment, civilization will slide unavoidably toward four abysses:
+
+- **Collapse of the social contract**: The foundation of modern human rights and equality is society's *structural dependence* on ordinary people. Once the masses become pure consumers with no channel to contribute, they lose their seat at the bargaining table. Within a few generations, the rights of the "provided for" become fragile beyond repair.
+- **Loss of agency and meaning**: People confirm their existence by creating value and being needed. Confining someone to virtual entertainment and passive feeding produces nothing but collective emptiness, depression, and spiritual decay.
+- **Bifurcation of the species**: Social production is the training ground for reason, cooperation, and responsibility. If 1% of elites steer AI to solve complex problems while 99% degenerate into mere sensory consumers, humanity will split into two distinct subspecies in cognition and willpower.
+- **A single point of failure for civilization**: When the decisions and production of an entire civilization are concentrated in a few elites and algorithms, any blind spot or systemic deviation becomes uncorrectable by a public that has long lost the capacity to organize — and the whole civilization faces collapse.
+
+The conclusion is stark: **we must never substitute "high-welfare captivity" for "dignified participation."** Any institution fit for the AI era must ensure that every ordinary person remains an indispensable participant in social production.
+
 ## III. How the Mechanism Works
 
 An idea without a mechanism is only a beautiful sentence. Here is the core design of Universal Basic Resources.
@@ -148,6 +163,32 @@ When the unit of account shifts from "money" to "ecological allowance," a long-i
 
 ---
 
+### 4. Everyone is a "basic shareholder"
+
+UBR is often misunderstood as just another form of welfare. Quite the opposite — it is a **ticket into social production**.
+
+In the AI era, computation and energy appear to be the productive forces, but the truly scarce factor of production is ecological carrying capacity. Without quotas, even the most powerful data center cannot legitimately expand. When a person sells their surplus ecological quota to a factory, data center, or high-consuming household, they are not selling "having used a little less." They are contributing the most scarce **environmental factor of production** to socialized production.
+
+Ordinary people are no longer dependents awaiting relief:
+
+- Holding a share of the Earth's ecology, they become "basic shareholders" participating in social dividends;
+- The production system remains structurally dependent on every one of them — without mass thrift and quota supply, the machinery of industry and computation cannot legitimately expand;
+- Wealth flows naturally through markets from high consumers to frugal, low-carbon, ecologically mindful people.
+
+UBI turns people into the opposite of shareholders — pure consumers. UBR gives everyone a stake. **The difference is not money; it is whether you are a participant in production or a passive bystander being provided for.**
+
+### 5. The institutional prototype: cap-and-trade, down to every natural person
+
+UBR is not a fantasy. Its engineering prototype is a mechanism already proven in industry: **cap-and-trade** — carbon trading.
+
+What we propose is to take this mechanism, mature at the level of nations and corporations, and use AI and IoT infrastructure to bring it down to the granularity of individual natural persons:
+
+- **Anchor to physical limits**: Take the ecological carrying capacity of the Earth and of regions as the total ceiling, and set baseline quotas for air (carbon space), sunlight (energy), clean water, and living space.
+- **Down to the individual**: Every natural person receives an equal annual quota at birth, monitored, accounted for, and dispatched by AI at microscopic granularity.
+- **Only outside the red line does trading occur**: The lifeline is permanently locked and never enters the market; only the improvement allowance is traded on open markets.
+
+In this design, AI ceases to be merely a tool of commercial competition and becomes society's **ecological accounting and dispatch infrastructure** — giving vast computing power a long-term, high-value application beyond commercial return on investment.
+
 ## IV. Two Objections We Must Answer Head-On
 
 Any proposal to reshape social machinery provokes two primal fears. We do not hide them in an appendix — we place them here, in the open, and answer them directly.
@@ -179,6 +220,16 @@ In fact, under the existing system, the poor are precisely those most easily dis
 **A world where breathing costs money is not a world worth entering. This design exists to ensure such a world never arrives.**
 
 ---
+
+### Three governance iron laws
+
+The two objections above point to the same fear: could a system that holds everyone's resource data turn against the people themselves? Our answer goes beyond technical promises — we write it into three inviolable institutional rules:
+
+1. **Accounting without surveillance**: As described above, edge computing and zero-knowledge proofs ensure the system settles only resource totals locally. Monitoring anyone's movements, speech, or social relations in the name of ecological management is strictly forbidden.
+2. **Dynamic equity**: Baseline quotas cannot be one-size-fits-all. AI must weight and calibrate them by regional climate (such as heating needs in cold zones), altitude, age, and health status, and must publish the calibration rules openly, avoiding algorithmic bias and regional injustice.
+3. **Anti-financial-monopoly**: Strictly cap quota holdings, introduce expiry-decay mechanisms, and prohibit packaging basic ecological quotas into high-leverage derivatives for hoarding and speculation. The quota market must serve real production and ecological balance, never becoming a new tool for a few to harvest the many.
+
+These three are not patches — they are preconditions. **Without them, UBR would degenerate into a panopticon or a financial bubble; with them, it becomes an institution that genuinely serves people.**
 
 ## V. From Manifesto to Reality
 

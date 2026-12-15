@@ -22,6 +22,14 @@ Looking for the short overview instead? See the [README language index](README.i
 
 ---
 
+## Other documents
+
+- **Initiative** — formal proposal for public discussion — [full language index](DOCS.i18n.md#initiative)
+- **One-Pager** — concise institutional framework — [full language index](DOCS.i18n.md#one-pager)
+- **Complete document index** (all 3 documents × 11 languages) — [DOCS.i18n.md](DOCS.i18n.md)
+
+---
+
 ## License
 
 This manifesto and all its translations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [LICENSE](LICENSE) for details.

@@ -107,6 +107,21 @@ Lorsque l'IA cesse d'être un simple outil d'extraction pour devenir le tableau 
 
 ---
 
+### 4. L'avertissement le plus profond : refuser une société de « zoo d'élites »
+
+Certains demanderont : puisque l'IA peut rendre l'abondance matérielle presque gratuite, pourquoi ne pas laisser une petite élite détenant la puissance de calcul et le capital diriger la production, et simplement « prendre soin » de tous les autres en leur versant des prestations généreuses et des divertissements ?
+
+Notre réponse est non — et c'est précisément le piège dont nous devons nous méfier le plus.
+
+Le travail n'est peut-être plus une nécessité pour la survie, mais **la participation à la production sociale** reste une nécessité pour les êtres humains en tant qu'espèce et en tant que citoyens. Si l'immense majorité est exclue du système de production, maintenue en vie par des prestations et apaisée par des divertissements, la civilisation glissera inévitablement vers quatre abîmes :
+
+- **Effondrement du contrat social** : le fondement des droits de l'homme et de l'égalité modernes est la *dépendance structurelle* de la société envers les gens ordinaires. Une fois les masses devenues de purs consommateurs, sans aucun canal de contribution, elles perdent leur siège à la table des négociations. En quelques générations, les droits des « assistés » deviennent d'une fragilité irréparable.
+- **Perte d'agentivité et effondrement du sens** : les êtres humains confirment leur existence en créant de la valeur et en étant nécessaires. Enfermer quelqu'un dans les divertissements virtuels et le gavage passif ne produit rien d'autre qu'un vide collectif, une dépression et une dégradation spirituelle.
+- **Bifurcation de l'espèce** : la production sociale est le lieu où se forgent la raison, la coopération et le sens des responsabilités. Si 1 % des élites pilotent l'IA pour résoudre des problèmes complexes pendant que 99 % de la population dégénère en une masse de simples consommateurs sensoriels, l'humanité se scindera en deux sous-espèces distinctes par la cognition et la volonté.
+- **Point de défaillance unique pour la civilisation** : lorsque les décisions et la production d'une civilisation entière sont concentrées entre les mains de quelques élites et de systèmes algorithmiques, tout angle mort ou toute déviation systémique devient irrécupérable pour un public qui a depuis longtemps perdu sa capacité d'organisation — et la civilisation tout entière risque l'effondrement.
+
+La conclusion est sans appel : **nous ne devons jamais substituer une « captivité à hautes prestations » à une « participation digne ».** Toute institution adaptée à l'ère de l'IA doit garantir que chaque personne ordinaire demeure un maillon indispensable de la grande production socialisée.
+
 ## III. Comment fonctionne le mécanisme
 
 Une idée sans mécanisme n'est qu'une belle phrase. Voici la conception centrale des Ressources Universelles de Base.
@@ -148,6 +163,32 @@ Lorsque l'unité de compte passe de « l'argent » à « l'allocation écologiqu
 
 ---
 
+### 4. Chacun est un « actionnaire de base »
+
+Les Ressources Universelles de Base (UBR) sont souvent comprises, à tort, comme une nouvelle forme d'assistance. Tout au contraire — elles constituent un **ticket d'entrée dans la production socialisée**.
+
+À l'ère de l'IA, la puissance de calcul et l'énergie semblent être les forces productives, mais le facteur de production réellement rare est la capacité de charge environnementale. Sans quotas, même le centre de données le plus puissant ne peut s'étendre légalement. Lorsqu'une personne vend son quota écologique excédentaire à une usine, un centre de données ou un foyer à forte consommation, elle ne vend pas « avoir un peu moins consommé » : elle apporte à la grande production socialisée le facteur de production le plus rare, à savoir le **facteur environnemental**.
+
+Ainsi, les gens ordinaires ne sont plus des faibles attendant secours :
+
+- Détenant une part de l'écologie de la Terre, ils deviennent des « actionnaires de base » participant aux dividendes sociaux ;
+- Le système de production reste structurellement dépendant de chacun d'eux — sans la sobriété carbone et l'offre de quotas du plus grand nombre, la machine industrielle et informatique ne peut s'étendre légalement ;
+- La richesse circule naturellement par le marché des gros consommateurs vers les gens ordinaires, sobres, à faible empreinte carbone et soucieux de l'écologie.
+
+Le Revenu Universel de Base (UBI) transforme les gens en l'opposé d'actionnaires — de purs consommateurs ; les UBR, eux, donnent à chacun une part. **La différence ne réside pas dans l'argent, mais dans le fait d'être un participant à la production ou un spectateur assisté.**
+
+### 5. Le prototype institutionnel : le plafonnement et l'échange (cap-and-trade), jusqu'à chaque personne physique
+
+Les UBR ne sont pas une conception sortie de nulle part. Leur prototype d'ingénierie est un mécanisme déjà éprouvé dans l'industrie : le **plafonnement et l'échange (cap-and-trade)**, autrement dit le commerce du carbone.
+
+Ce que nous proposons, c'est de prendre ce mécanisme — arrivé à maturité au niveau des États et des entreprises — et, grâce aux infrastructures de l'IA et de l'Internet des objets (IoT), de le descendre jusqu'à la granularité de la personne physique :
+
+- **Ancrage aux limites physiques** : prendre la capacité de charge environnementale de la Terre et des régions comme plafond total, et fixer les quotas de base pour l'air (espace d'émission de carbone), la lumière solaire (énergie), l'eau propre et l'espace de vie.
+- **Descente à l'individu** : chaque personne physique reçoit à la naissance un quota annuel égal, suivi, comptabilisé et réparti par l'IA à granularité microscopique.
+- **Seul ce qui est hors de la ligne rouge circule** : la ligne de vie est verrouillée en permanence et n'entre jamais sur le marché ; seule l'allocation d'amélioration est négociée sur les marchés ouverts.
+
+Dans cette conception, l'IA cesse d'être un simple outil de compétition commerciale pour devenir l'**infrastructure de comptabilisation et de répartition écologiques** de toute la société — offrant ainsi à l'immense puissance de calcul une application durable et à forte valeur ajoutée, au-delà du seul rendement commercial.
+
 ## IV. Deux objections auxquelles nous devons répondre frontalement
 
 Toute proposition visant à remodeler les rouages sociaux suscite deux peurs premières. Nous ne les cachons pas dans une annexe — nous les plaçons ici, à découvert, et y répondons directement.
@@ -179,6 +220,16 @@ En réalité, dans le système actuel, les pauvres sont précisément ceux que l
 **Un monde où respirer coûte de l'argent n'est pas un monde dans lequel il vaut la peine d'entrer. Cette conception existe pour qu'un tel monde n'arrive jamais.**
 
 ---
+
+### Les trois lois d'airain de la gouvernance
+
+Les deux objections qui précèdent pointent vers une même crainte : un système qui détient les données de ressources de chacun ne risque-t-il pas de se retourner contre les personnes elles-mêmes ? Notre réponse ne se limite pas à des promesses techniques — nous l'inscrivons dans trois lois d'airain institutionnelles et inviolables :
+
+1. **Comptabiliser sans espionner** : comme nous l'avons vu, l'informatique en périphérie et les preuves à divulgence nulle garantissent que le système ne règle localement que les totaux de ressources. Toute surveillance des déplacements, des paroles ou des relations sociales au nom de la gestion écologique est strictement interdite.
+2. **Équité dynamique** : les quotas de base ne peuvent être uniformes. L'IA doit les pondérer et les calibrer selon le climat régional (comme le besoin de chauffage dans les zones froides), l'altitude, l'âge et l'état de santé, et rendre publiques les règles de calibration pour tous, afin d'éviter les biais algorithmiques et les injustices régionales.
+3. **Prévention du monopole financier** : plafonner strictement les positions détenues, instaurer un mécanisme de décroissance par expiration, et interdire de conditionner les quotas écologiques de base en dérivés à fort effet de levier à des fins de thésaurisation et de spéculation. Le marché des quotas doit servir la production réelle et l'équilibre écologique, et non devenir un nouvel outil permettant à quelques capitaux d'exploiter la majorité.
+
+Ces trois lois ne sont pas des rustines — elles sont des préalables. **Sans elles, les UBR dégénéreraient en panopticon ou en bulle financière ; avec elles, elles deviennent une institution qui sert réellement les êtres humains.**
 
 ## V. Du manifeste à la réalité
 

@@ -107,6 +107,21 @@ Cuando la IA deja de ser una mera herramienta de extracción para convertirse en
 
 ---
 
+### 4. La advertencia más profunda: rechazar una sociedad de «zoo de élites»
+
+Algunos preguntarán: si la IA puede hacer que la abundancia material sea casi gratuita, ¿por qué no dejar que una pequeña élite que controla la potencia de cálculo y el capital dirija la producción y simplemente «cuide» de todos los demás, repartiéndoles prestaciones generosas y entretenimiento?
+
+Nuestra respuesta es no — y precisamente ese es el engaño del que más debemos desconfiar.
+
+El trabajo quizá ya no sea una necesidad para la supervivencia, pero **la participación en la producción social** sigue siendo una necesidad para los seres humanos como especie y como ciudadanos. Si a la inmensa mayoría se la excluye del sistema productivo, se la mantiene con prestaciones y se la apacigua con entretenimiento, la civilización resbalará inevitablemente hacia cuatro abismos:
+
+- **Colapso del contrato social**: el cimiento de los derechos humanos y de la igualdad modernos es la *dependencia estructural* de la sociedad respecto de las personas corrientes. Una vez que las masas se convierten en puros consumidores, sin ningún canal para aportar, pierden su sitio en la mesa de negociación. En unas pocas generaciones, los derechos de los «mantenidos» se vuelven frágiles hasta lo irreparable.
+- **Pérdida de agencia y del sentido**: las personas confirman su existencia creando valor y siendo necesarias. Encerrar a alguien en el entretenimiento virtual y la alimentación pasiva no produce sino un vacío colectivo, depresión y degradación espiritual.
+- **Bifurcación de la especie**: la producción social es el lugar donde se forjan la razón, la cooperación y el sentido de la responsabilidad. Si el 1 % de las élites maneja la IA para resolver problemas complejos mientras el 99 % de la población degenera en meros consumidores sensoriales, la humanidad se dividirá en dos subespecies distintas en cognición y voluntad.
+- **Punto único de fallo de la civilización**: cuando las decisiones y la producción de una civilización entera se concentran en unas pocas élites y sistemas algorítmicos, cualquier ángulo muerto o desviación sistémica resulta irreducible para un público que hace tiempo perdió su capacidad de organizarse — y la civilización entera se enfrenta al colapso.
+
+La conclusión es rotunda: **nunca debemos sustituir la «participación digna» por una «cautividad de alta asistencia».** Toda institución adecuada a la era de la IA debe garantizar que cada persona corriente siga siendo un eslabón indispensable de la gran producción socializada.
+
 ## III. Cómo funciona el mecanismo
 
 Una idea sin mecanismo es solo una frase bonita. Esta es la concepción central de los Recursos Básicos Universales.
@@ -148,6 +163,32 @@ Cuando la unidad de cuenta pasa del «dinero» a la «asignación ecológica», 
 
 ---
 
+### 4. Cada persona es un «accionista básico»
+
+Los Recursos Básicos Universales (RBU/UBR) suelen malinterpretarse como una nueva forma de asistencia. Todo lo contrario: son un **boleto de entrada a la producción socializada**.
+
+En la era de la IA, la potencia de cálculo y la energía parecen las fuerzas productivas, pero el factor de producción realmente escaso es la capacidad de carga ambiental. Sin cuotas, ni el centro de datos más potente puede expandirse legalmente. Cuando una persona vende su cuota ecológica sobrante a una fábrica, un centro de datos o un hogar de alto consumo, no está vendiendo «haber consumido un poco menos»: está aportando a la gran producción socializada el factor productivo más escaso, el **factor ambiental**.
+
+Así, las personas corrientes dejan de ser débiles que esperan auxilio:
+
+- Al poseer una parte de la ecología de la Tierra, se convierten en «accionistas básicos» que participan de los dividendos sociales;
+- El sistema productivo sigue dependiendo estructuralmente de cada una de ellas — sin la austeridad baja en carbono y el suministro de cuotas de la mayoría, la maquinaria industrial y de cálculo no puede expandirse legalmente;
+- La riqueza fluye naturalmente a través del mercado desde los grandes consumidores hacia las personas corrientes, frugales, bajas en carbono y cuidadosas con la ecología.
+
+El IBU convierte a las personas en el opuesto de los accionistas — en consumidores puros; el RBU, en cambio, da a cada quien una participación. **La diferencia no está en el dinero, sino en si eres un participante de la producción o un espectador mantenido.**
+
+### 5. El prototipo institucional: tope y comercio (cap-and-trade), hasta cada persona física
+
+El RBU no es una ocurrencia sin base. Su prototipo de ingeniería es un mecanismo ya consolidado en la industria: el **tope y comercio (cap-and-trade)**, es decir, el comercio de emisiones.
+
+Lo que proponemos es tomar este mecanismo, maduro a nivel de Estados y empresas, y, apoyándonos en la infraestructura de la IA y del Internet de las Cosas (IoT), llevarlo hasta la granularidad de la persona física:
+
+- **Anclaje a los límites físicos**: tomar la capacidad de carga ambiental de la Tierra y de las regiones como techo total, y fijar cuotas básicas de aire (espacio de emisión de carbono), luz solar (energía), agua limpia y espacio vital.
+- **Descender al individuo**: cada persona física recibe al nacer una cuota anual igualitaria, supervisada, contabilizada y asignada por la IA con granularidad microscópica.
+- **Solo fuera de la línea roja se comercia**: la línea de vida queda bloqueada de forma permanente y nunca entra al mercado; solo la asignación de mejora se negocia en mercados abiertos.
+
+En este diseño, la IA deja de ser una mera herramienta de competencia comercial para convertirse en la **infraestructura de contabilidad y despacho ecológico** de toda la sociedad — ofreciendo a la enorme potencia de cálculo una aplicación duradera y de alto valor más allá del rendimiento comercial.
+
 ## IV. Dos objeciones que debemos responder de frente
 
 Toda propuesta que pretende remodelar los engranajes sociales despierta dos miedos primordiales. No los escondemos en un apéndice: los ponemos aquí, a la vista, y los respondemos directamente.
@@ -179,6 +220,16 @@ De hecho, en el sistema actual los pobres son justamente quienes resultan más f
 **Un mundo donde respirar cuesta dinero no es un mundo al que valga la pena entrar. Este diseño existe para que ese mundo nunca llegue.**
 
 ---
+
+### Las tres leyes de hierro de la gobernanza
+
+Las dos objeciones anteriores apuntan al mismo temor: ¿podría un sistema que posee los datos de recursos de cada persona volverse contra las propias personas? Nuestra respuesta no se limita a promesas técnicas: la escribimos en tres leyes institucionales inquebrantables:
+
+1. **Contabilizar sin espiar**: como se expuso antes, la computación en el borde y las pruebas de conocimiento cero garantizan que el sistema solo liquide localmente los totales de recursos. Queda estrictamente prohibido vigilar desplazamientos, palabras o relaciones sociales en nombre de la gestión ecológica.
+2. **Equidad dinámica**: las cuotas básicas no pueden ser uniformes. La IA debe ponderarlas y calibrarlas según el clima regional (como la necesidad de calefacción en zonas frías), la altitud, la edad y el estado de salud, y hacer públicas las reglas de calibración para todos, evitando los sesgos algorítmicos y la injusticia regional.
+3. **Prevención del monopolio financiero**: limitar estrictamente las posiciones máximas en cuotas, establecer mecanismos de caducidad y prohibir empaquetar las cuotas ecológicas básicas en derivados de alto apalancamiento para acapararlas y especular. El mercado de cuotas debe servir a la producción real y al equilibrio ecológico, no convertirse en una nueva herramienta con la que unos pocos cosechan a la mayoría.
+
+Estas tres no son parches: son precondiciones. **Sin ellas, el RBU degeneraría en un panóptico o en una burbuja financiera; con ellas, se convierte en una institución que realmente sirve a las personas.**
 
 ## V. Del manifiesto a la realidad
 
