@@ -1,5 +1,16 @@
 # La Ley de Recursos Básicos en la Era de la IA
 
+## Documentos
+
+| Documento | Descripción | Enlaces |
+|---|---|---|
+| **Manifiesto** | Propuesta civilizatoria completa (ensayo narrativo) | [Versión en español](MANIFESTO.es.md) · [Todos los idiomas](MANIFESTO.i18n.md) |
+| **Iniciativa** | Propuesta formal para el debate público y las políticas | [Versión en español](INITIATIVE.es.md) · [Todos los idiomas](DOCS.i18n.md#initiative) |
+| **Resumen (One-Pager)** | Marco institucional en una página — para compartir | [Versión en español](ONEPAGER.es.md) · [Todos los idiomas](DOCS.i18n.md#one-pager) |
+
+[Índice completo](DOCS.i18n.md)
+
+
 > Marco ideológico central (nombres propuestos: *Derechos de Cuotas Ecológicas* o *La Ley de Recursos Básicos para la Era de la Post-Escasez*)
 
 Para que la idea sea comprendida rápidamente por el público, los académicos y los responsables políticos, debe destilarse en una narrativa de tres pasos: **punto de dolor — avance — mecanismo**.

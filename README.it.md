@@ -1,5 +1,16 @@
 # La Legge delle Risorse Fondamentali nell'Epoca dell'IA
 
+## Documenti
+
+| Documento | Descrizione | Link |
+|---|---|---|
+| **Manifesto** | Proposta civilizzativa completa (saggio narrativo) | [Versione italiana](MANIFESTO.it.md) · [Tutte le lingue](MANIFESTO.i18n.md) |
+| **Iniziativa** | Proposta formale per il dibattito pubblico e le politiche | [Versione italiana](INITIATIVE.it.md) · [Tutte le lingue](DOCS.i18n.md#initiative) |
+| **Sintesi (One-Pager)** | Quadro istituzionale in una pagina — da condividere | [Versione italiana](ONEPAGER.it.md) · [Tutte le lingue](DOCS.i18n.md#one-pager) |
+
+[Indice completo](DOCS.i18n.md)
+
+
 > Quadro ideologico centrale (nomi proposti: *Diritti di Quota Ecologica* o *La Legge delle Risorse Fondamentali per l'Epoca della Post-Scarsità*)
 
 Per rendere l'idea rapidamente comprensibile al pubblico, agli studiosi e ai decisori politici, va distillata in una narrazione in tre passaggi: **punto dolente — svolta — meccanismo**.

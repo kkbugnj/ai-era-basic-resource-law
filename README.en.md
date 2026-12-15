@@ -1,5 +1,16 @@
 # The Basic Resource Law in the AI Era
 
+## Documents
+
+| Document | Description | Links |
+|---|---|---|
+| **Manifesto** | The full civilizational proposal (narrative essay) | [English version](MANIFESTO.en.md) · [All languages](MANIFESTO.i18n.md) |
+| **Initiative** | Formal proposal for public discussion and policy | [English version](INITIATIVE.en.md) · [All languages](DOCS.i18n.md#initiative) |
+| **One-Pager** | Institutional framework at a glance — easy to share | [English version](ONEPAGER.en.md) · [All languages](DOCS.i18n.md#one-pager) |
+
+[Complete index](DOCS.i18n.md)
+
+
 > Full manifesto: [A Civilizational Proposal for the AI Era](MANIFESTO.i18n.md) (11 languages)
 
 > Core Ideological Framework (proposed names: *Ecological Quota Rights* or *The Basic Resource Law for the Post-Scarcity Era*)

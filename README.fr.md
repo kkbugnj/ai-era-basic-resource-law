@@ -1,5 +1,16 @@
 # La Loi des Ressources Fondamentales à l'Ère de l'IA
 
+## Documents
+
+| Document | Description | Liens |
+|---|---|---|
+| **Manifeste** | Proposition civilisationnelle complète (essai narratif) | [Version française](MANIFESTO.fr.md) · [Toutes les langues](MANIFESTO.i18n.md) |
+| **Initiative** | Proposition formelle pour le débat public et les politiques | [Version française](INITIATIVE.fr.md) · [Toutes les langues](DOCS.i18n.md#initiative) |
+| **Synthèse (One-Pager)** | Cadre institutionnel en une page — à diffuser | [Version française](ONEPAGER.fr.md) · [Toutes les langues](DOCS.i18n.md#one-pager) |
+
+[Index complet](DOCS.i18n.md)
+
+
 > Cadre idéologique central (noms proposés : *Droits aux Quotas Écologiques* ou *La Loi des Ressources Fondamentales pour l'Ère de la Post-Pénurie*)
 
 Pour rendre l'idée rapidement compréhensible par le public, les chercheurs et les décideurs politiques, elle doit être distillée en une narration en trois étapes : **point de rupture — avancée — mécanisme**.

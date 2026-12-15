@@ -1,5 +1,16 @@
 # A Lei dos Recursos Básicos na Era da IA
 
+## Documentos
+
+| Documento | Descrição | Links |
+|---|---|---|
+| **Manifesto** | Proposta civilizacional completa (ensaio narrativo) | [Versão em português](MANIFESTO.pt.md) · [Todos os idiomas](MANIFESTO.i18n.md) |
+| **Iniciativa** | Proposta formal para debate público e políticas | [Versão em português](INITIATIVE.pt.md) · [Todos os idiomas](DOCS.i18n.md#initiative) |
+| **Resumo (One-Pager)** | Quadro institucional numa página — para partilhar | [Versão em português](ONEPAGER.pt.md) · [Todos os idiomas](DOCS.i18n.md#one-pager) |
+
+[Índice completo](DOCS.i18n.md)
+
+
 > Estrutura ideológica central (nomes propostos: *Direitos de Cotas Ecológicas* ou *A Lei dos Recursos Básicos para a Era da Pós-Escassez*)
 
 Para que a ideia seja rapidamente compreendida pelo público, pelos acadêmicos e pelos formuladores de políticas, ela precisa ser destilada em uma narrativa de três etapas: **ponto de dor — avanço — mecanismo**.

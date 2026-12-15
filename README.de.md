@@ -1,5 +1,16 @@
 # Das Grundressorgesetz im KI-Zeitalter
 
+## Dokumente
+
+| Dokument | Beschreibung | Links |
+|---|---|---|
+| **Manifest** | Vollständiger zivilisatorischer Vorschlag (erzählerischer Essay) | [Deutsche Fassung](MANIFESTO.de.md) · [Alle Sprachen](MANIFESTO.i18n.md) |
+| **Initiative** | Formeller Vorschlag für öffentliche Debatte und Politik | [Deutsche Fassung](INITIATIVE.de.md) · [Alle Sprachen](DOCS.i18n.md#initiative) |
+| **Kurzfassung (One-Pager)** | Institutioneller Rahmen auf einer Seite — zum Teilen | [Deutsche Fassung](ONEPAGER.de.md) · [Alle Sprachen](DOCS.i18n.md#one-pager) |
+
+[Vollständiger Index](DOCS.i18n.md)
+
+
 > Zentraler ideologischer Rahmen (vorgeschlagene Namen: *Ökologische Quotenrechte* oder *Das Grundressorgesetz für das Zeitalter des Überflusses*)
 
 Um die Idee für die Öffentlichkeit, Wissenschaftler und politische Entscheidungsträger schnell verständlich zu machen, muss sie auf eine dreistufige Erzählung reduziert werden: **Schmerzpunkt — Durchbruch — Mechanismus**.
